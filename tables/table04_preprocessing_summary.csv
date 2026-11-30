@@ -1,0 +1,10 @@
+Step,Action_Taken,Justification
+Unit Conversion,mass_multiplier + mass_wrt -> mass_earth (x317.8 for Jupiter),Standardizes mixed Earth/Jupiter units
+Unit Conversion,radius_multiplier + radius_wrt -> radius_earth (x11.209 for Jupiter),Standardizes mixed Earth/Jupiter units
+Row Filtering,Dropped 5 'Unknown' planet_type rows (5250 -> 5245),Too few samples to form a valid class
+Invalid Value Fix,Clipped 3 negative eccentricity values to 0.0,Physical eccentricity must be >= 0
+Category Grouping,Grouped 7 rare detection methods (<=24 rows each) into 'Other',Prevents sparse one-hot columns
+Log Transformation,"log10 applied to orbital_radius, orbital_period, mass_earth, radius_earth",Compresses heavy right-skew (spans 5+ orders)
+Train/Test Split,80/20 stratified split (random_state=42),Preserves 3.7% Terrestrial minority class
+Pipeline Imputation,Median (numeric) & Most Frequent (categorical) fit on train only,Prevents train-test data leakage
+Feature Scaling,"StandardScaler for LR, KNN, SVM, Ridge, Lasso, K-Means; unscaled for Trees",Distance/gradient models require unit variance

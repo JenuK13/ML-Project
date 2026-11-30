@@ -1,0 +1,4 @@
+Model,Best_Alpha,Test_R2_log10,Test_RMSE_log10,Nonzero_Coefs
+Linear Regression (OLS),N/A,0.37,0.32056,11
+Ridge (L2),0.0001,0.37,0.32056,11
+Lasso (L1),0.0001,0.36972,0.32063,10

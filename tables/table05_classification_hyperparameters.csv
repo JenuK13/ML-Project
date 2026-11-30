@@ -1,0 +1,7 @@
+Model,Best_Hyperparameters,CV_F1_Macro_Mean,CV_F1_Macro_Std,Tune_Time_s
+Logistic Regression,{'C': 0.1},0.4531,0.0099,1.39
+K-Nearest Neighbours,{'n_neighbors': 7},0.5309,0.0144,0.16
+Decision Tree (CART),"{'max_depth': 15, 'min_samples_leaf': 1}",0.5337,0.0117,0.35
+SVM (Linear),{'C': 1.0},0.4606,0.009,4.32
+SVM (RBF),"{'C': 50.0, 'gamma': 1.0}",0.5594,0.0112,28.81
+Random Forest,"{'max_depth': 15, 'min_samples_leaf': 5, 'n_estimators': 200}",0.5954,0.0146,12.03

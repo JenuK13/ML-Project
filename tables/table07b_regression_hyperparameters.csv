@@ -1,0 +1,11 @@
+Feature_Set,Model,Best_Hyperparameters,CV_R2_Mean,CV_R2_Std,Tune_Time_s
+Set A (No Mass),Linear Regression,Default,0.3667,0.0154,0.04
+Set A (No Mass),Ridge (L2),{'alpha': 31.62278},0.3671,0.0145,1.46
+Set A (No Mass),Lasso (L1),{'alpha': 0.00018},0.3668,0.015,0.24
+Set A (No Mass),Decision Tree Regressor,"{'max_depth': 10, 'min_samples_leaf': 10}",0.586,0.0227,0.33
+Set A (No Mass),Random Forest Regressor,"{'max_depth': 15, 'min_samples_leaf': 1, 'n_estimators': 300}",0.6652,0.0337,28.3
+Set B (With Mass),Linear Regression,Default,0.8543,0.0111,0.04
+Set B (With Mass),Ridge (L2),{'alpha': 5.62341},0.8543,0.0111,0.36
+Set B (With Mass),Lasso (L1),{'alpha': 0.0001},0.8543,0.0111,0.23
+Set B (With Mass),Decision Tree Regressor,"{'max_depth': 7, 'min_samples_leaf': 10}",0.9392,0.0067,0.33
+Set B (With Mass),Random Forest Regressor,"{'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 300}",0.9521,0.0047,31.66

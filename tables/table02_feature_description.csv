@@ -1,0 +1,14 @@
+Column,Description,Type,Unit,Role
+name,Official exoplanet identifier,String,None,Identifier (excluded)
+distance,Distance of host star from Earth,Float,Parsecs (pc) / Light-years*,Input feature
+stellar_magnitude,Apparent visual magnitude of host star,Float,mag,Input feature
+planet_type,NASA classification of planet size/composition,Categorical,5 classes,Classification target
+discovery_year,Year the exoplanet was confirmed,Integer,Year (1992-2023),Input feature
+mass_multiplier,Planet mass scalar before unit conversion,Float,Earth or Jupiter,Raw mass (converted)
+mass_wrt,Reference body for mass_multiplier,Categorical,Earth / Jupiter,Unit reference
+radius_multiplier,Planet radius scalar before unit conversion,Float,Earth or Jupiter,Raw radius (converted)
+radius_wrt,Reference body for radius_multiplier,Categorical,Earth / Jupiter,Unit reference
+orbital_radius,Semi-major axis of planet orbit,Float,AU,Input feature (log)
+orbital_period,Orbital period around host star,Float,Years (assumed),Input feature (log)
+eccentricity,"Orbital eccentricity (0=circular, <1=elliptical)",Float,Dimensionless,Input feature
+detection_method,Observational technique used for discovery,Categorical,11 methods,Input feature (encoded)

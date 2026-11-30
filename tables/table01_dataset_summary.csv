@@ -1,0 +1,14 @@
+Column,Dtype,Non_Null_Count,Missing_Count,Missing_Pct,Unique_Values
+name,object,5250,0,0.0,5250
+distance,float64,5233,17,0.32,2542
+stellar_magnitude,float64,5089,161,3.07,2875
+planet_type,object,5250,0,0.0,5
+discovery_year,int64,5250,0,0.0,31
+mass_multiplier,float64,5227,23,0.44,1721
+mass_wrt,object,5227,23,0.44,2
+radius_multiplier,float64,5233,17,0.32,1032
+radius_wrt,object,5233,17,0.32,2
+orbital_radius,float64,4961,289,5.5,2827
+orbital_period,float64,5250,0,0.0,1278
+eccentricity,float64,5250,0,0.0,178
+detection_method,object,5250,0,0.0,11

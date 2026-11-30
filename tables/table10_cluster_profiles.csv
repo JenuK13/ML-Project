@@ -1,0 +1,4 @@
+Cluster,Count,log_mass_earth,log_radius_earth,log_orbital_radius,log_orbital_period,Mean_Mass_Earth,Mean_Radius_Earth,Mean_Orbital_Radius_AU,Mean_Orbital_Period_Yr
+0,833,2.3912,1.0787,-1.2046,-1.8094,246.16,11.99,0.0624,0.0155
+1,904,2.8123,1.0699,0.4007,0.6593,649.06,11.75,2.516,4.563
+2,3508,0.6914,0.3076,-1.0312,-1.5195,4.91,2.03,0.0931,0.0302

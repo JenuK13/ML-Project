@@ -1,0 +1,7 @@
+Model,Recall_Gas Giant,Recall_Neptune-like,Recall_Super Earth,Recall_Terrestrial
+Logistic Regression,0.5798,0.5205,0.3229,0.5897
+K-Nearest Neighbours,0.7638,0.6575,0.5674,0.1026
+Decision Tree (CART),0.7669,0.5562,0.4639,0.2821
+SVM (Linear),0.589,0.5068,0.3292,0.6923
+SVM (RBF),0.7669,0.5479,0.5141,0.6667
+Random Forest,0.8221,0.611,0.5455,0.4103
